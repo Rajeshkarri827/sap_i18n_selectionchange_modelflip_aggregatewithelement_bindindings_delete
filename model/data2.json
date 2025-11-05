@@ -1,0 +1,28 @@
+{
+  "employees": [
+    {
+      "name": "Arjun Reddy",
+      "role": "Software Developer",
+      "rating": 4.5,
+      "salary": 45000
+    },
+    {
+      "name": "Meera Sharma",
+      "role": "UX Designer",
+      "rating": 4.2,
+      "salary": 50000
+    },
+    {
+      "name": "Vikram Singh",
+      "role": "QA Engineer",
+      "rating": 3.8,
+      "salary": 35000
+    },
+    {
+      "name": "Sneha Gupta",
+      "role": "Project Manager",
+      "rating": 4.7,
+      "salary": 70000
+    }
+  ]
+}

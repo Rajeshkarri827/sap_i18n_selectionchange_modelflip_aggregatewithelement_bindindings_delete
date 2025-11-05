@@ -1,0 +1,21 @@
+<mvc:View
+    controllerName="naruto.project5.controller.View3"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Panel id="_IDGenPanel" headerText="Project Summary" expandable="true" expanded="false"  class="sapUiSmallMargin sapUiNoContentPadding">
+
+        <VBox id="_IDGenVBox2" class="sapUiSmallMargin sapUiMediumMarginTop">
+            <Title id="_IDGenTitle2" text="View 3 - Project Summary" level="H3" />
+
+            <Label id="_IDGenLabel8" text="Current Project:" />
+            <Text id="_IDGenText15" text="Employee Management Dashboard" />
+
+            <Label id="_IDGenLabel9" text="Project Status:" />
+            <ObjectStatus id="_IDGenObjectStatus" text="In Progress" state="Warning" />
+
+            <Button id="_IDGenButton2" text="Mark as Completed" type="Accept" press=".onMarkCompleted" />
+        </VBox>
+
+    </Panel>
+</mvc:View>

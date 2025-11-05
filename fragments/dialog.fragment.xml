@@ -1,0 +1,9 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core">
+    <Dialog id="_IDGenDialog" title="Welcome" class="sapUiContentPadding">
+        <VBox id="_IDGenVBox1" class="sapUiSmallMargin">
+            <Text id="_IDGenText12" text="Welcome to UI5 Fragment Dialog Box" />
+            <Button id="_IDGenButton1" text="Close" press="onClick" />
+        </VBox>
+    </Dialog>
+</core:FragmentDefinition>
+ 

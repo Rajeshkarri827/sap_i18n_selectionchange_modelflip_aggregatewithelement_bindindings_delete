@@ -1,0 +1,19 @@
+<mvc:View
+    controllerName="naruto.project5.controller.View2"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Panel id="_IDGenPanel1" headerText="Department Info" expandable="true" expanded="false"  class="sapUiSmallMargin sapUiNoContentPadding">
+    <VBox id="_IDGenVBox3" class="sapUiSmallMargin sapUiMediumMarginTop">
+
+        <Title id="_IDGenTitle1" text="View 2 - Department Info" level="H3" />
+
+        <Label id="_IDGenLabel5" text="Department:" />
+        <Text id="_IDGenText" text="Research &amp; Development" />
+
+        <Label id="_IDGenLabel6" text="Head of Department:" />
+        <Text id="_IDGenText14" text="Dr. Kakashi Hatake" />
+
+        <Button id="_IDGenButton" text="Show Department" type="Emphasized" press=".onShowDepartment" />
+    </VBox>
+    </Panel>
+</mvc:View>

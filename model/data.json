@@ -1,0 +1,28 @@
+{
+  "employees": [
+    {
+      "name": "Rajesh",
+      "role": "Frontend Developer",
+      "rating": 4.8,
+      "salary": 55000
+    },
+    {
+      "name": "Anita",
+      "role": "UI Designer",
+      "rating": 4.5,
+      "salary": 50000
+    },
+    {
+      "name": "Mani",
+      "role": "Tester",
+      "rating": 4.2,
+      "salary": 48000
+    },
+    {
+      "name": "Vijay",
+      "role": "Manager",
+      "rating": 4.9,
+      "salary": 65000 
+    }
+  ]
+}
